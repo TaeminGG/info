@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.header-button {
+  background-color: #FFFFFF;
+  /* Weight 2  */
+  border-width: 2px; 
+  /* Stroke 15% opacity */
+  border-color: rgb(0 0 0 / 0.15); /* border-black/15 */
+  /* Corner Radius 12px */
+  border-radius: 12px; 
+  display: flex;
+  align-items: center;
+  /* 텍스트와 아이콘을 양 끝으로 정렬 */
+  justify-content: space-between; 
+  
+  /* Figma 픽셀 크기 반영 */
+  width: 195px;
+  height: 44px;
+  /* 내부 패딩 반영 (좌 18px, 우 18px - 대칭 적용) */
+  padding-left: 18px;
+  padding-right: 18px; 
+}
+
+/* 카드 및 차트 박스에 적용할 부드러운 그림자 스타일 */
+.card-shadow {
+  box-shadow: 0 4px 10px -2px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+}
